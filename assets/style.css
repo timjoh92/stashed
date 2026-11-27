@@ -71,3 +71,10 @@ footer .wrap { padding-top: 18px; padding-bottom: 28px; display: flex; flex-wrap
   .shots { gap: 8px; }
   .shots img { border-radius: 10px; }
 }
+
+.guide-shot { margin: 20px 0; }
+.guide-shot img { width: 240px; max-width: 60%; height: auto; border-radius: 18px; border: 1px solid var(--line); display: block; }
+.get { font-size: 19px; margin-top: 24px; }
+ul.guides { list-style: none; padding: 0; }
+ul.guides li { padding: 14px 0; border-bottom: 1px solid var(--line); }
+ul.guides a { font-size: 19px; }
