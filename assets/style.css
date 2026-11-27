@@ -78,3 +78,5 @@ footer .wrap { padding-top: 18px; padding-bottom: 28px; display: flex; flex-wrap
 ul.guides { list-style: none; padding: 0; }
 ul.guides li { padding: 14px 0; border-bottom: 1px solid var(--line); }
 ul.guides a { font-size: 19px; }
+.press-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.press-grid img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); display: block; }
