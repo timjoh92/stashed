@@ -79,5 +79,14 @@ footer .wrap { padding-top: 18px; padding-bottom: 28px; display: flex; flex-wrap
 ul.guides { list-style: none; padding: 0; }
 ul.guides li { padding: 14px 0; border-bottom: 1px solid var(--line); }
 ul.guides a { font-size: 19px; }
+<<<<<<< HEAD
 .press-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .press-grid img { width: 100%; height: auto; border-radius: 14.02% / 6.45%; display: block; }
+=======
+.table-wrap { overflow-x: auto; margin: 24px 0; width: min(1040px, calc(100vw - 40px)); margin-left: calc(50% - min(520px, 50vw - 20px)); }
+table.compare { border-collapse: collapse; font-size: 14px; min-width: 760px; }
+table.compare th, table.compare td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+table.compare thead th { font-weight: 600; color: var(--muted); }
+table.compare tr.ours { background: var(--surface); }
+main ul li { margin-bottom: 8px; }
+>>>>>>> origin/main
