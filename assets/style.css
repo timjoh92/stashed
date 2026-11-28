@@ -57,8 +57,10 @@ dd { margin: 4px 0 0; }
 .hero { text-align: center; }
 .hero img.icon { width: 112px; height: 112px; border-radius: 25px; margin-top: 48px; box-shadow: 0 6px 24px rgba(0,0,0,.18); }
 .hero h1 { margin-top: 20px; }
+/* Screenshots keep the app's oak corners: 185/1320 of the width (185/2868 of the height), concentric with the
+   oak's curve, and no border line. Only a device mockup the owner provides is shown otherwise. */
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 32px 0; }
-.shots img { width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); display: block; }
+.shots img { width: 100%; height: auto; border-radius: 14.02% / 6.45%; display: block; }
 .points { list-style: none; padding: 0; margin: 0 auto; max-width: 560px; text-align: left; }
 .points li { padding: 10px 0; border-bottom: 1px solid var(--line); }
 
@@ -69,14 +71,13 @@ footer .wrap { padding-top: 18px; padding-bottom: 28px; display: flex; flex-wrap
   h1 { font-size: 32px; }
   header.site nav { gap: 12px; }
   .shots { gap: 8px; }
-  .shots img { border-radius: 10px; }
 }
 
 .guide-shot { margin: 20px 0; }
-.guide-shot img { width: 240px; max-width: 60%; height: auto; border-radius: 18px; border: 1px solid var(--line); display: block; }
+.guide-shot img { width: 240px; max-width: 60%; height: auto; border-radius: 14.02% / 6.45%; display: block; }
 .get { font-size: 19px; margin-top: 24px; }
 ul.guides { list-style: none; padding: 0; }
 ul.guides li { padding: 14px 0; border-bottom: 1px solid var(--line); }
 ul.guides a { font-size: 19px; }
 .press-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-.press-grid img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); display: block; }
+.press-grid img { width: 100%; height: auto; border-radius: 14.02% / 6.45%; display: block; }
