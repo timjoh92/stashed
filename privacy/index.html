@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy Policy – Stashed</title>
-<meta name="description" content="Stashed – Wardrobe keeps your clothes and photos on your iPhone. It sends anonymous usage counts to PostHog (EU) unless you turn that off, and an approximate location to Apple for the weather.">
+<meta name="description" content="Stashed – Wardrobe keeps your clothes and photos on your iPhone. It sends anonymous usage counts to PostHog (EU) unless you turn that off, an approximate location to Apple for the weather, and, in the Feed, only what you choose to post.">
 <link rel="icon" href="../assets/icon.jpg">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
@@ -20,22 +20,74 @@
 <main class="wrap">
 <h1>Privacy Policy</h1>
 <p class="meta">Effective date: 1 December 2026</p>
-<p>Stashed – Wardrobe (“Stashed”, “the app”) is made by Tim Johansson. This policy explains what happens to your information when you use the app. The short version: <strong>Everything you put in the app stays on your iPhone. The app sends only anonymous counts of which features are used, and you can turn that off.</strong> The only other thing that leaves your iPhone is an approximate location for the weather, sent to Apple only if you turn the weather on.</p>
+<p>Stashed – Wardrobe (“Stashed”, “the app”) is made by Tim Johansson. This policy explains what happens to your information when you use the app. The short version: <strong>Everything you put in the app stays on your iPhone, unless you post it to the Feed. The app sends only anonymous counts of which features are used, and you can turn that off.</strong> The weather sends an approximate location to Apple, only if you turn it on. Looking around the Feed needs no account and sends nothing that says who you are. Posting needs an invitation and Sign in with Apple, and only what you post is shared.</p>
 
 <h2>What the app stores, and where</h2>
-<p>Your garments, their photos and cut-outs, their details (type, colors, material, brand, price, notes and so on), your styles and your settings are stored only on your iPhone, inside the app. They are never sent to us or to anyone else. We have no server. Apart from the usage counts and the weather described below, the app makes no network connections.</p>
+<p>Your garments, their photos and cut-outs, their details (type, colors, material, brand, price, notes and so on), your styles and your settings are stored only on your iPhone, inside the app. They are never sent to us or to anyone else, except what you choose to post to the Feed (below). Apart from the usage counts, the weather and the Feed described below, the app makes no network connections.</p>
 
 <h2>Anonymous usage counts</h2>
-<p>To learn which features people use and what keeps them using the app, Stashed sends anonymous usage events to PostHog, our analytics provider, which processes them on our behalf. This is on by default and you can turn it off at any time in Profile → Help improve Stashed.</p>
+<p>To learn which features people use and what keeps them using the app, Stashed sends anonymous usage events to PostHog, our analytics provider, which processes them on our behalf. This is on by default and you can turn it off at any time in Settings → Help improve Stashed.</p>
 <ul>
 <li><strong>What is sent:</strong> events such as “a garment was added”, “a style was opened” or “a filter was used”, with simple counts and categories (for example how many garments you have, or the type of a garment, such as “Jackets”). Also what PostHog’s library adds to every event: the app version and build, your iPhone model (the general kind, such as “iPhone”), iOS version, language, time zone, screen size, whether you are on Wi-Fi or cellular, and whether the app is a TestFlight build. Plus a random install ID and a session ID that change nothing about who you are and are not linked to you. No profile of you is created.</li>
 <li><strong>What is never sent:</strong> your photos or cut-outs, the names of your garments or styles, brands, notes, prices, or anything you type. There is no account, and your name, email address and the advertising identifier are never used. We do not store your IP address or work out your location from these events: your IP address passes through PostHog’s servers on the way, is not stored, and the app tells PostHog not to derive a location from it (PostHog may use it briefly to spot bots).</li>
 <li><strong>Where:</strong> the events go to PostHog’s cloud in the EU (Frankfurt), and are not used for advertising or sold.</li>
-<li><strong>Turning it off:</strong> switch off Profile → Help improve Stashed. If the app starts with it off, PostHog is never started: nothing is sent and PostHog is not contacted. If you switch it off while the app is open, no new events are recorded; events already waiting to be sent (about half a minute of use) may still go out, or stay on your iPhone unsent while it is off. When it is on, PostHog’s library fetches its remote settings once each time the app starts, which carries no data about you. Deleting the app removes the random install ID from your iPhone.</li>
+<li><strong>Turning it off:</strong> switch off Settings → Help improve Stashed. If the app starts with it off, PostHog is never started: nothing is sent and PostHog is not contacted. If you switch it off while the app is open, no new events are recorded; events already waiting to be sent (about half a minute of use) may still go out, or stay on your iPhone unsent while it is off. When it is on, PostHog’s library fetches its remote settings once each time the app starts, which carries no data about you. Deleting the app removes the random install ID from your iPhone.</li>
 </ul>
 
 <h2>Weather</h2>
 <p>The wardrobe can show today’s weather. It asks for your location only when you tap the weather, and you can say no or turn it off at any time in Settings. When it is on, the app rounds your location to an area about a kilometre wide and sends only that to Apple, through Apple’s WeatherKit and Maps, to get the forecast and the name of your town. It is not linked to you, not sent to us, and not stored by the app. Apple handles it under its own privacy policy. Weather data is provided by Apple Weather.</p>
+
+<h2>The Feed</h2>
+<p>The Feed is a public feed of outfits and garments posted by members. Anyone can look around it without an account. Posting is by invitation, with Sign in with Apple. The Feed runs on a server that Supabase hosts for us in the EU (Frankfurt). The app asks nothing of it until you open the Feed for the first time.</p>
+
+<h3>Looking around, with no account</h3>
+<ul>
+<li><strong>What your iPhone sends:</strong> requests for the feed, members’ pages and the posts’ pictures. They carry no account, no name and no install ID, and never a list of whom you follow. A member’s iPhone browses the Feed the same way, signed out.</li>
+<li><strong>Follows, saves and hidden members stay on your iPhone,</strong> in a file beside your wardrobe, and move with your iPhone’s backup. Your iPhone works out the Following page itself, from the same list of recent posts every reader gets.</li>
+<li><strong>The private numbers:</strong> when you follow a member or save a post, your iPhone sends a nameless +1 a while later (and −1 when you undo it). The server only moves a count, and stores nothing about who sent it. Only the member sees their own numbers: their followers and each post’s saves.</li>
+<li><strong>What we can’t hide:</strong> every request reaches the server from an IP address, as with any website, and Supabase keeps its request logs, with that address, for a short time. We store no reader’s IP address and build nothing that reads those logs. So our promise is this: whom you follow, what you save and what you look at is never stored, never read, and made hard to see. It is not impossible to observe.</li>
+<li><strong>Pictures on your iPhone:</strong> your iPhone keeps the list of recent posts and the pictures it has shown, so the Feed opens at once. It drops a post’s pictures when that post has left the Feed, the next time the Feed loads. The pictures are left out of your iPhone’s backups.</li>
+</ul>
+
+<h3>Reports</h3>
+<ul>
+<li>Anyone can report a post, with a reason from a short list. A report made without an account carries the post, the reason and a random code your iPhone makes at its first report and uses for nothing else, so several reports from one iPhone count once. A member’s report is made with their account, so it says which member made it: when three different members report a post, it is hidden from the Feed until we have looked at it.</li>
+<li>Reports are read by Tim Johansson, who makes Stashed. We see how many reports a post has and their reasons, never who made them, and the member who posted is never told. New posts are also looked at by an automated assistant we run, which can hide a post that plainly isn’t clothes until we have looked at it. It never removes a post or suspends anyone.</li>
+<!-- DRAFT, to settle before publishing: the automated assistant (the screening agent, Task 23) is not built yet, and if it runs on Claude, posts' pictures go to Anthropic: a new processor for the policy to name. -->
+<li>A report is kept until its post is gone. A member’s own reports go with their account.</li>
+</ul>
+
+<h3>Posting, with an account</h3>
+<ul>
+<li><strong>Joining:</strong> you need an invitation code from a member, and Sign in with Apple. The app asks Apple for neither your name nor your email address: we get only the ID Apple gives Stashed for your Apple Account, which means nothing outside Stashed. You confirm that you are 16 or older and agree to the <a href="../house-rules/">house rules</a>.</li>
+<li><strong>Your profile:</strong> the name you choose, Womenswear or Menswear, and up to three styles. Anyone can see them, and when you joined. Only you see your followers, your posts’ saves and your invitations. We also keep who invited you, the codes you make and who joined with them, whether your account is active or suspended, and the reason, if a post of yours was removed or your account suspended.</li>
+<li><strong>A post:</strong> a picture of the clothes alone, made from your cut-outs, and its pieces: each one’s type and colour, and its brand only if you switch on Show brands. The server removes any camera data or location from the picture before keeping it. Never sent: your photos, your room, notes, prices, sizes, a garment’s own name, or anything of garments not in the post. Before you post, your iPhone checks the picture for a face, on the iPhone, and a picture with a face is not posted.</li>
+<li><strong>A post is public.</strong> Anyone can see it, in the app or outside it, for as long as it is in the Feed.</li>
+<li><strong>Signing in:</strong> Supabase’s sign-in service keeps your account’s Apple ID and, for each signed-in session, the IP address and device type it recorded. It also keeps a log of sign-in events, such as signing in and deleting the account.</li>
+<!-- DRAFT, to settle before publishing: what Supabase Auth keeps on the hosted project (an e-mail address from Apple, the audit log's contents and how long, a session's address and user agent) is not yet verified there: supabase/README.md, "Still open". Correct this item and the next to what is found. -->
+<li><strong>Your email address:</strong> the app never asks for it. If Apple passes Supabase an address anyway, we never read it or use it.</li>
+</ul>
+
+<h3>When a post breaks the house rules</h3>
+<ul>
+<li>We can remove a post, or suspend a member. The member sees the reason on their own page in the Feed, since we have no email address to write to. A suspended member’s posts are hidden from everyone until the suspension is lifted.</li>
+<li>When an account suspended for breaking the house rules is deleted, we keep a one-way hash of its Apple ID: a fingerprint from which the ID can’t be read back. It only lets us refuse the same Apple Account if it tries to join again. An ordinary deletion keeps nothing like it.</li>
+</ul>
+
+<h3>Removing a post, deleting your account</h3>
+<ul>
+<li><strong>A post</strong> you remove leaves the Feed at once, with its pictures, saves and reports.</li>
+<li><strong>Your account:</strong> in the Feed, tap the person at the top to open your profile, then Delete account. At once, your profile, your posts, your invitations no one has used, your numbers, your reports and the reasons we gave you leave the Feed. Your pictures and your sign-in are deleted at once too, or within minutes when a step has to be tried again, and Stashed’s access through Sign in with Apple is ended. The people you invited keep their accounts, with the link to you cleared. Your wardrobe on your iPhone is not touched.</li>
+<li><strong>What can stay for a while:</strong> a copy of a picture that a network cache or a reader’s iPhone already fetched may still be shown for up to a day. And each night a copy of the Feed’s data and pictures is kept on the Stashed owner’s Mac for 14 days, so a removed post or a deleted account stays in those copies for up to 14 days. They are used only to restore the Feed if something goes wrong.</li>
+</ul>
+
+<h3>Where it is kept, and why</h3>
+<ul>
+<li>Supabase (Supabase, Inc.) hosts the Feed’s database, pictures and sign-in in its EU region, in Frankfurt, and processes them on our behalf under a data processing agreement that includes the EU’s standard contractual clauses.</li>
+<li>Nothing from the Feed is sold or used for advertising.</li>
+<li>The anonymous usage counts above include the Feed’s: the Feed opened, a post opened, a follow, a save, a report, someone joining or posting. Never a member, a name, a post or a code. A “posted” or “joined” count is sent at about the time a post or a member appears, so we don’t claim it could never be matched to one; we never try.</li>
+<li>We use a member’s data to run the Feed they asked to post in, and reports and the rest to keep the Feed safe and within its house rules. You can ask us for a copy of what we hold about you, or to correct or delete it, by writing to the address below. You can also complain to the data protection authority where you live.</li>
+</ul>
 
 <h2>Camera and photos</h2>
 <ul>
@@ -48,10 +100,10 @@
 
 <h2>What we do not do</h2>
 <ul>
-<li>No account or sign-in.</li>
+<li>No account needed. An account exists only for posting to the Feed.</li>
 <li>No tracking across apps or websites, and no advertising.</li>
-<li>The only third-party code in the app is PostHog’s analytics library, described above.</li>
-<li>No selling of data, and nothing shared except the anonymous usage events above.</li>
+<li>The only third-party code in the app is PostHog’s analytics library and Supabase’s library for the Feed, both described above.</li>
+<li>No selling of data, and nothing shared except the anonymous usage events and what you post to the Feed, described above.</li>
 </ul>
 
 <h2>Export and backups</h2>
@@ -61,10 +113,10 @@
 </ul>
 
 <h2>Deleting your data</h2>
-<p>Delete a garment or style in the app to remove it. Deleting the app removes all of its data from your iPhone.</p>
+<p>Delete a garment or style in the app to remove it. Deleting the app removes all of its data from your iPhone. Your posts and your account for posting stay in the Feed until you remove them in the app (see The Feed): deleting the app does not delete them.</p>
 
 <h2>Children</h2>
-<p>The app does not collect personal information from anyone, including children. The usage events are anonymous and contain nothing a person types or photographs.</p>
+<p>The usage events are anonymous and contain nothing a person types or photographs. Anyone can look around the Feed without an account. Posting to it is only for people 16 or older, who confirm it when they join. If you believe someone younger has an account for posting, write to us and we will delete it.</p>
 
 <h2>This website</h2>
 <p>This website is hosted on GitHub Pages. It uses no cookies, analytics or third-party scripts, and loads nothing from other sites. GitHub may log visitors’ IP addresses for security, as described in <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>.</p>
@@ -73,12 +125,13 @@
 <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
 
 <h2>Contact</h2>
-<p>Questions about this policy: <a href="mailto:tim.johansson5@gmail.com">tim.johansson5@gmail.com</a></p>
+<p>Questions about this policy, or about your data in the Feed: <a href="mailto:tim.johansson5@gmail.com">tim.johansson5@gmail.com</a>. The Feed’s <a href="../house-rules/">house rules</a> say what may be posted.</p>
 </main>
 <footer><div class="wrap">
 <span>© 2026 Tim Johansson</span>
 <a href="../support/">Support</a>
 <a href="../privacy/">Privacy Policy</a>
+<a href="../house-rules/">House rules</a>
 <a href="mailto:tim.johansson5@gmail.com">tim.johansson5@gmail.com</a>
 </div></footer>
 </body>

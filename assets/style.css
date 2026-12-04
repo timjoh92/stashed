@@ -85,3 +85,5 @@ table.compare th, table.compare td { text-align: left; vertical-align: top; padd
 table.compare thead th { font-weight: 600; color: var(--muted); }
 table.compare tr.ours { background: var(--surface); }
 main ul li { margin-bottom: 8px; }
+
+h3 { font-size: 19px; font-weight: 600; margin: 24px 0 4px; }
