@@ -52,8 +52,8 @@
 <h3>Reports</h3>
 <ul>
 <li>Anyone can report a post, with a reason from a short list. A report made without an account carries the post, the reason and a random code your iPhone makes at its first report and uses for nothing else, so several reports from one iPhone count once. A member’s report is made with their account, so it says which member made it: when three different members report a post, it is hidden from the Feed until we have looked at it.</li>
-<li>Reports are read by Tim Johansson, who makes Stashed. We see how many reports a post has and their reasons, never who made them, and the member who posted is never told. New posts are also looked at by an automated assistant we run, which can hide a post that plainly isn’t clothes until we have looked at it. It never removes a post or suspends anyone.</li>
-<!-- DRAFT, to settle before publishing: the automated assistant (the screening agent, Task 23) is not built yet, and if it runs on Claude, posts' pictures go to Anthropic: a new processor for the policy to name. -->
+<li>Reports are read by Tim Johansson, who makes Stashed. We see how many reports a post has and their reasons, never who made them, and the member who posted is never told.</li>
+<li><strong>The daily look:</strong> once a day, new and newly reported posts are also looked at by an automated assistant we run on Claude, an AI model made by Anthropic. It sees each post’s small picture (the same one any reader gets), the member’s public name and member ID, and how many reports of each reason the post has. Never who reported, and nothing else. It can hide a post that plainly breaks the house rules until we have looked at it. A person decides every doubt, and it never removes a post or suspends anyone. Anthropic receives what the assistant sees and handles it under its own terms and privacy policy.</li>
 <li>A report is kept until its post is gone. A member’s own reports go with their account.</li>
 </ul>
 
@@ -63,15 +63,13 @@
 <li><strong>Your profile:</strong> the name you choose, Womenswear or Menswear, and up to three styles. Anyone can see them, and when you joined. Only you see your followers, your posts’ saves and your invitations. We also keep who invited you, the codes you make and who joined with them, whether your account is active or suspended, and the reason, if a post of yours was removed or your account suspended.</li>
 <li><strong>A post:</strong> a picture of the clothes alone, made from your cut-outs, and its pieces: each one’s type and colour, and its brand only if you switch on Show brands. The server removes any camera data or location from the picture before keeping it. Never sent: your photos, your room, notes, prices, sizes, a garment’s own name, or anything of garments not in the post. Before you post, your iPhone checks the picture for a face, on the iPhone, and a picture with a face is not posted.</li>
 <li><strong>A post is public.</strong> Anyone can see it, in the app or outside it, for as long as it is in the Feed.</li>
-<li><strong>Signing in:</strong> Supabase’s sign-in service keeps your account’s Apple ID and, for each signed-in session, the IP address and device type it recorded. It also keeps a log of sign-in events, such as signing in and deleting the account.</li>
-<!-- DRAFT, to settle before publishing: what Supabase Auth keeps on the hosted project (an e-mail address from Apple, the audit log's contents and how long, a session's address and user agent) is not yet verified there: supabase/README.md, "Still open". Correct this item and the next to what is found. -->
-<li><strong>Your email address:</strong> the app never asks for it. If Apple passes Supabase an address anyway, we never read it or use it.</li>
+<li><strong>Signing in:</strong> Supabase’s sign-in service keeps your account’s Apple ID and, while you are signed in, your session’s IP address and device type. It keeps no email address and no phone number: the app never asks for either.</li>
 </ul>
 
 <h3>When a post breaks the house rules</h3>
 <ul>
 <li>We can remove a post, or suspend a member. The member sees the reason on their own page in the Feed, since we have no email address to write to. A suspended member’s posts are hidden from everyone until the suspension is lifted.</li>
-<li>When an account suspended for breaking the house rules is deleted, we keep a one-way hash of its Apple ID: a fingerprint from which the ID can’t be read back. It only lets us refuse the same Apple Account if it tries to join again. An ordinary deletion keeps nothing like it.</li>
+<li>When an account suspended for breaking the house rules is deleted, we keep a one-way hash of its Apple ID: a fingerprint from which the ID can’t be read back. It only lets us refuse the same Apple Account if it tries to join again, and it is deleted after three years. An ordinary deletion keeps nothing like it.</li>
 </ul>
 
 <h3>Removing a post, deleting your account</h3>
@@ -84,6 +82,7 @@
 <h3>Where it is kept, and why</h3>
 <ul>
 <li>Supabase (Supabase, Inc.) hosts the Feed’s database, pictures and sign-in in its EU region, in Frankfurt, and processes them on our behalf under a data processing agreement that includes the EU’s standard contractual clauses.</li>
+<li>Anthropic receives the small pictures, members’ public names and report counts of the posts in the daily look (under Reports), and nothing else from the Feed.</li>
 <li>Nothing from the Feed is sold or used for advertising.</li>
 <li>The anonymous usage counts above include the Feed’s: the Feed opened, a post opened, a follow, a save, a report, someone joining or posting. Never a member, a name, a post or a code. A “posted” or “joined” count is sent at about the time a post or a member appears, so we don’t claim it could never be matched to one; we never try.</li>
 <li>We use a member’s data to run the Feed they asked to post in, and reports and the rest to keep the Feed safe and within its house rules. You can ask us for a copy of what we hold about you, or to correct or delete it, by writing to the address below. You can also complain to the data protection authority where you live.</li>
