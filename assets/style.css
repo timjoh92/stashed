@@ -87,3 +87,20 @@ table.compare tr.ours { background: var(--surface); }
 main ul li { margin-bottom: 8px; }
 
 h3 { font-size: 19px; font-weight: 600; margin: 24px 0 4px; }
+
+/* The press kit */
+.toc { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 8px 0 8px; font-size: 15px; }
+.press .copy { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 4px 18px; }
+.press p.copy { padding: 14px 18px; }
+.draft { color: #a33; font-size: 15px; }
+blockquote.maker { margin: 12px 0; padding: 0 0 0 18px; border-left: 2px solid var(--oak); }
+blockquote.maker .sign { color: var(--muted); font-size: 15px; }
+ul.details li { margin-bottom: 10px; }
+.press figure { margin: 0; }
+.press figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; text-align: center; }
+dl.facts dt { margin-top: 14px; }
+table.facts-table { border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+table.facts-table caption { text-align: left; padding-bottom: 6px; }
+table.facts-table td { padding: 4px 18px 4px 0; border-bottom: 1px solid var(--line); }
+table.facts-table td:nth-child(even) { font-variant-numeric: tabular-nums; padding-right: 32px; }
+video.film { width: 240px; max-width: 60%; border-radius: 14.02% / 6.45%; display: block; margin: 12px 0; background: #000; }
