@@ -1,0 +1,119 @@
+Stashed: testo stampa (italiano). https://timjoh92.github.io/stashed/press/it/
+Cartella stampa
+
+Stashed: Armadio e outfit, per iPhone e iPad. Il tuo guardaroba, custodito con cura.
+
+Tutto quello che serve per scrivere di Stashed è in questa pagina: i dati, testi da copiare, gli screenshot, un video e l'icona. Nessun link scade. Scarica screenshot, icona e testo (zip, 53 MB).
+
+In breve
+
+Stashed è un'app per l'armadio, per iPhone e iPad. Si fotografa un capo, l'app lo scontorna sul telefono e il capo prende il suo posto su una parete di marmo o di piastrelle smaltate, accanto al resto dei vestiti, sotto una lampada che si regola da sé. Da lì si compongono gli outfit, si decide cosa indossare ogni giorno e si prepara la valigia per i viaggi. La versione 2.6 aggiunge una mappa di oltre 2.000 negozi vintage e dell'usato in otto città, 121 a Milano. Stashed è fatta da Tim Johansson, sviluppatore indipendente a Göteborg, in Svezia.
+
+Più a lungo
+
+Stashed mette davanti a te tutto quello che hai. Ogni capo aggiunto viene scontornato dalla sua foto e allineato sulla parete, simile con simile: prima i capi di sopra, poi pantaloni e gonne, poi scarpe e borse. La parete è di marmo bianco, di lunghe piastrelle smaltate o di piccole piastrelle rosa, incorniciata in rovere. Una lampada sopra va dal freddo al caldo e dal tenue al luminoso. Spegnendola, la stanza diventa buia.
+
+Un capo si aggiunge con una foto. Basta inquadrarlo con la fotocamera o scegliere foto che si hanno già: Stashed trova il capo, lo scontorna e ne suggerisce tipo, colori, fantasia e materiale, tutto sull'iPhone. Funziona anche uno screenshot o l'email d'ordine di un negozio online: i capi arrivano già scontornati.
+
+Per comporre un outfit si tocca Crea stile. Arrivano le aste, ogni capo sulla sua gruccia disegnata, e si toccano i capi che si vogliono. Gli stili stanno su mensole di rovere, e Idea ne compone uno con i propri vestiti quando serve uno spunto. In Piani si mette un outfit su qualsiasi giorno, e la lista per la valigia di un viaggio nasce dai giorni pianificati. Stato conta cosa si è indossato, in base ai giorni pianificati, e quanto è costato ogni capo per volta, in base ai prezzi inseriti.
+
+L'armadio e le sue foto restano sull'iPhone. Non serve un account. Solo per pubblicare nel Feed, dove i membri invitati condividono outfit, ne serve uno.
+
+Novità della 2.6: la mappa
+
+Una mappa dei negozi vintage e dell'usato a Milano, Göteborg, Stoccolma, Copenaghen, Berlino, Londra, Parigi e New York. Le catene solidali e i piccoli negozi vintage stanno fianco a fianco, con etichette per filtrare. Si vede quali sono aperti adesso, si salvano quelli da visitare e si segue un percorso a piedi tra l'uno e l'altro. Ogni città è stata raccolta negozio per negozio, da dati cartografici aperti, Google Maps, le guide della città e il sito di ogni negozio, e letta per intero prima di inserire un solo negozio. Gli orari vengono dal sito del negozio, quando ce l'ha. Nessun negozio paga per esserci.
+
+Negozi sulla mappa, 16 dicembre 2026
+
+Milano 121 Londra 470
+
+Parigi 450 New York 359
+
+Berlino 264 Copenaghen 217
+
+Stoccolma 115 Göteborg 91
+
+Dallo sviluppatore
+
+Volevo vedere i miei vestiti come li mostra un buon negozio: in ordine, con spazio attorno a ogni capo, in una bella luce. Non in un armadio troppo pieno, e non a mucchi sul pavimento.
+
+Gran parte del lavoro è andata in cose che nessuno chiede. La lampada illumina la stanza ma mai i vestiti, così un maglione blu navy resta blu navy con qualsiasi luce. Il marmo è disegnato dall'app, non fotografato. La mia prima lastra era a macchia aperta, e sotto una fila di camicie sembrava una macchia d'inchiostro, quindi l'ho tolta. Un armadio vuoto si riempie di fiori finché non arriva il primo capo. Ho provato ognuna di queste cose sul mio telefono, più e più volte, finché non sembrava giusta in mano.
+
+La mappa è nata a Göteborg, dove vivo, perché posso andare nei negozi e controllarli di persona.
+
+Tim Johansson, Göteborg
+
+I dettagli
+
+Le parti di Stashed che meritano uno sguardo da vicino, e che si vedono nelle immagini qui sotto.
+
+- La lampada illumina la stanza, non i vestiti. Calore e intensità cambiano la parete, le aste e il legno. Ogni capo mantiene i colori della propria foto.
+- Il buio è la lampada spenta. Non c'è un tema scuro. Abbassando del tutto la lampada, il marmo diventa una pietra quasi nera con morbide venature grigie, le piastrelle uno smalto antracite e il rovere metallo spazzolato.
+- Il marmo è disegnato, non fotografato. Una lastra diagonale di marmo bianco, generata sul telefono.
+- Una gruccia per ogni capo. Sulle aste, una gruccia in filo cromato poggia sulle spalle di quel capo. Un maglione girocollo chiuso non ha gruccia, solo il gancio nel collo.
+- Lo scontorno tiene la gruccia. Fotografando una camicia appesa a una porta, Stashed tiene la camicia e la sua gruccia e lascia la porta.
+- Ciò che va riparato ha un cartellino. Un capo da aggiustare porta un piccolo cartellino di rovere con una croce incisa, appeso a un cordino alla gruccia.
+- Un armadio vuoto fa fiorire. Cosmee, digitali e lavanda crescono dietro la mensola, sbocciano in circa dieci secondi e ondeggiano quando si inclina il telefono.
+- L'insegna gira. Quando le parole cambiano, ogni pannello dell'insegna in alto ruota come la faccia di un cubo.
+- I caratteri. Bellefair per i titoli, San Francisco per tutto il resto, e nessuna parola in maiuscolo.
+- Pensata per un grande armadio. È fatta per contenere 1.500 capi e 500 outfit su un iPhone di tre anni fa.
+
+Cosa la rende diversa
+
+- È una stanza, non un elenco: una parete, mensole di rovere e una lampada, con i propri vestiti in ordine.
+- Non c'è un account, e gli scontorni si fanno sull'iPhone. L'armadio e le sue foto restano lì.
+- Ha una mappa dei negozi dell'usato in otto città, raccolta negozio per negozio, e nessun negozio paga per esserci.
+
+Provarla in cinque minuti
+
+Stashed si scarica gratis, quindi non serve alcun codice.
+
+- Aprire l'app, scegliere Moda donna o Moda uomo e toccare Prova la demo. Compare un armadio pieno, senza dover fotografare nulla.
+- Sotto l'armadio, la lampadina apre la luce e il pulsante della mappa apre i negozi.
+- Toccare Crea stile per vedere le aste, poi Idea per un outfit.
+- Nel profilo si cambia la parete, e da lì si esce anche dalla demo.
+- Aggiungere un capo vero: stenderlo sul pavimento e fotografarlo dall'alto. Così lo scontorno viene più pulito.
+
+Chi scrive di Stashed può chiedere un invito per pubblicare nel Feed: basta scrivere all'indirizzo qui sotto.
+
+Dati
+
+Nome: Stashed. Su App Store: Stashed: Armadio e outfit.
+
+Sviluppatore: Tim Johansson, sviluppatore indipendente, Göteborg, Svezia.
+
+Prima uscita: Marzo 2025. La versione 2.0, il nuovo design, a novembre 2026.
+
+Versione attuale: 2.6, 16 dicembre 2026.
+
+Prezzo: Gratis da scaricare. Nessuna pubblicità.
+
+Dispositivi: iPhone e iPad con iOS 26 o successivi. I suggerimenti di Apple Intelligence richiedono iOS 27 e un iPhone compatibile; tutto il resto funziona anche senza.
+
+Lingue: Italiano, inglese, svedese, tedesco, spagnolo, francese, portoghese, russo, giapponese, coreano e cinese semplificato e tradizionale.
+
+Privacy: Nessun account. L'armadio e le sue foto restano sul dispositivo, ed è lì che i capi vengono riconosciuti e scontornati. Le statistiche d'uso anonime si possono disattivare nel profilo.
+
+App Store: apps.apple.com/app/id6743628950
+
+Contatti: tim.johansson5@gmail.com, in inglese o in svedese.
+
+Dati verificati il 16 dicembre 2026.
+
+Screenshot
+
+PNG a schermo intero da un iPhone 17 Pro Max, 1320 × 2868, senza cornice, con l'app in italiano. Toccane uno per la dimensione piena. Le stesse immagini in inglese.
+
+Video
+
+L'anteprima di App Store della 2.6: 29 secondi dell'app come funziona, senza voce (in inglese). Scarica l'MP4 (886 × 1920, H.264, 8.8 MB).
+
+Icona
+
+L'icona, PNG 1024 × 1024. Da usare così com'è.
+
+Uso dei materiali
+
+Testi, screenshot, video e icona di questa pagina possono essere usati in articoli su Stashed. Il nome si scrive Stashed, e «Stashed per iPhone e iPad» dove si citano i dispositivi.
+
+Apple, iPhone, iPad e App Store sono marchi di Apple Inc.

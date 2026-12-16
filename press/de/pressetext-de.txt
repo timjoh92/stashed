@@ -1,0 +1,119 @@
+Stashed: Pressetext (Deutsch). https://timjoh92.github.io/stashed/press/de/
+Pressekit
+
+Stashed: Garderobe & Outfits, für iPhone und iPad. Deine Garderobe, schön verwahrt.
+
+Alles, um über Stashed zu schreiben, steht auf dieser Seite: die Fakten, Texte zum Übernehmen, Screenshots, ein Film und das Icon. Keiner der Links läuft ab. Screenshots, Icon und Text herunterladen (zip, 53 MB).
+
+Kurz
+
+Stashed ist eine Garderoben-App für iPhone und iPad. Man fotografiert ein Kleidungsstück, die App stellt es auf dem Telefon frei, und es bekommt seinen Platz an einer Wand aus Marmor oder glasierten Fliesen, neben der übrigen Kleidung, unter einer Lampe, die man selbst einstellt. Dort stellt man Outfits zusammen, plant, was man an welchem Tag trägt, und packt für Reisen. Version 2.6 bringt eine Karte mit mehr als 2.000 Vintage- und Secondhand-Läden in acht Städten, davon 264 in Berlin. Stashed wird von Tim Johansson entwickelt, einem unabhängigen Entwickler in Göteborg, Schweden.
+
+Etwas länger
+
+Stashed stellt alles, was man besitzt, vor einem auf. Jedes Kleidungsstück wird aus seinem Foto freigestellt und an der Wand aufgereiht, Gleiches zu Gleichem: oben die Oberteile, dann Hosen und Röcke, dann Schuhe und Taschen. Die Wand ist weißer Marmor, lange glasierte Fliesen oder kleine rosa Kacheln, gerahmt in Eiche. Eine Lampe darüber reicht von kühl bis warm und von gedimmt bis hell. Schaltet man sie aus, wird der Raum dunkel.
+
+Ein Kleidungsstück kommt mit einem Foto hinzu. Man richtet die Kamera darauf oder wählt vorhandene Fotos, und Stashed findet das Teil, stellt es frei und schlägt Art, Farben, Muster und Material vor, alles auf dem iPhone. Ein Screenshot oder die Bestellmail eines Onlineshops geht auch: Die Teile darauf kommen freigestellt an.
+
+Für ein Outfit tippt man auf Style erstellen. Die Stangen erscheinen, jedes Teil auf seinem eigenen gezeichneten Bügel, und man tippt die Teile an, die man möchte. Styles stehen in Eichenregalen, und Idee legt eins aus der eigenen Kleidung zusammen, wenn man einen Anfang braucht. In der Planung legt man ein Outfit auf jeden beliebigen Tag, und die Packliste einer Reise ergibt sich aus den geplanten Tagen. Status zählt, was man getragen hat, anhand der geplanten Tage, und was ein Teil pro Tragen gekostet hat, anhand der selbst eingetragenen Preise.
+
+Die Garderobe und ihre Fotos bleiben auf dem iPhone. Ein Konto braucht man nicht. Nur wer im Feed posten möchte, wo eingeladene Mitglieder Outfits teilen, braucht eins.
+
+Neu in 2.6: die Karte
+
+Eine Karte mit Vintage- und Secondhand-Läden in Berlin, Göteborg, Stockholm, Kopenhagen, London, Paris, Mailand und New York. Wohltätigkeitsketten und kleine Vintage-Läden stehen nebeneinander, mit Tags zum Filtern. Man sieht, welche gerade geöffnet haben, merkt sich die, die man besuchen will, und geht eine Route zu Fuß zwischen ihnen ab. Jede Stadt wurde Laden für Laden zusammengetragen, aus offenen Kartendaten, Google Maps, den Stadtführern und der Website jedes Ladens, und ganz durchgelesen, bevor ein einziger Laden aufgenommen wurde. Die Öffnungszeiten stammen, wo es sie gibt, von der Website des Ladens. Kein Laden zahlt dafür, dabei zu sein.
+
+Läden auf der Karte, 16. Dezember 2026
+
+Berlin 264 London 470
+
+Paris 450 New York 359
+
+Kopenhagen 217 Mailand 121
+
+Stockholm 115 Göteborg 91
+
+Vom Entwickler
+
+Ich wollte meine eigene Kleidung so sehen, wie ein guter Laden sie zeigt: geordnet, mit Raum um jedes Teil, in gutem Licht. Nicht in einem überfüllten Schrank und nicht in Stapeln auf dem Boden.
+
+Die meiste Arbeit steckt in Dingen, nach denen niemand fragt. Die Lampe beleuchtet den Raum, aber nie die Kleidung, damit ein marineblauer Pullover in jedem Licht marineblau bleibt. Der Marmor wird von der App gezeichnet, nicht fotografiert. Meine erste Platte war gespiegelt, und unter einer Reihe Hemden sah sie aus wie ein Tintenklecks, also flog sie raus. Eine leere Garderobe lässt Blumen wachsen, bis das erste Kleidungsstück kommt. Jedes davon habe ich auf meinem eigenen Telefon ausprobiert, immer wieder, bis es in der Hand richtig aussah.
+
+Die Karte hat in Göteborg angefangen, wo ich wohne, weil ich zu den Läden hingehen und sie selbst prüfen kann.
+
+Tim Johansson, Göteborg
+
+Die Details
+
+Was an Stashed einen zweiten Blick lohnt, und was man in den Bildern unten sieht.
+
+- Die Lampe beleuchtet den Raum, nicht die Kleidung. Wärme und Helligkeit verändern die Wand, die Stangen und das Holz. Jedes Kleidungsstück behält die Farben seines eigenen Fotos.
+- Dunkel heißt: Lampe aus. Es gibt kein dunkles Design. Dreht man die Lampe ganz herunter, wird der Marmor zu einem fast schwarzen Stein mit weichen grauen Adern, die Fliesen zu anthrazitfarbener Glasur und die Eiche zu gebürstetem Metall.
+- Der Marmor ist gezeichnet, nicht fotografiert. Eine diagonale Platte weißer Marmor, auf dem Telefon gerendert.
+- Ein Bügel für jedes Teil. An den Stangen sitzt ein verchromter Drahtbügel auf den Schultern des jeweiligen Teils. Ein Pullover mit geschlossenem Ausschnitt bekommt gar keinen Bügel, nur den Haken im Kragen.
+- Die Freistellung behält den Bügel. Fotografiert man ein Hemd, das an einer Tür hängt, behält Stashed das Hemd und seinen Bügel und lässt die Tür weg.
+- Was geflickt werden muss, bekommt ein Schild. Ein Teil, das repariert werden soll, trägt ein kleines Eichenschild mit eingraviertem Kreuz, an einer Schnur am Bügel.
+- Eine leere Garderobe lässt Blumen wachsen. Schmuckkörbchen, Fingerhut und Lavendel wachsen hinter dem Regal hoch, blühen in etwa zehn Sekunden auf und wiegen sich, wenn man das Telefon neigt.
+- Das Schild dreht sich. Wenn sich die Worte ändern, rollt jedes Feld des Schilds oben herum wie die Seite eines Würfels.
+- Schrift. Bellefair für Überschriften, San Francisco für alles andere, und kein Wort in Großbuchstaben.
+- Für eine große Garderobe gebaut. Sie ist für 1.500 Kleidungsstücke und 500 Outfits auf einem drei Jahre alten iPhone gemacht.
+
+Was anders ist
+
+- Es ist ein Raum, keine Liste: eine Wand, Eichenregale und eine Lampe, mit der eigenen Kleidung in Ordnung daran.
+- Es gibt kein Konto, und die Freistellungen entstehen auf dem iPhone. Die Garderobe und ihre Fotos bleiben dort.
+- Es gibt eine Karte mit Secondhand-Läden in acht Städten, Laden für Laden zusammengetragen, und kein Laden zahlt dafür, dabei zu sein.
+
+In fünf Minuten ausprobieren
+
+Stashed ist kostenlos zum Herunterladen, ein Code ist also nicht nötig.
+
+- App öffnen, Damenmode oder Herrenmode wählen und auf Demo ausprobieren tippen. Eine volle Garderobe erscheint, ohne dass man etwas fotografieren muss.
+- Unter der Garderobe öffnet die Glühbirne das Licht und der Kartenknopf die Läden.
+- Auf Style erstellen tippen, um die Stangen zu sehen, dann auf Idee für ein Outfit.
+- Im Profil die Wand wechseln und dort auch die Demo verlassen.
+- Ein echtes Kleidungsstück hinzufügen: flach auf den Boden legen und von oben fotografieren. So wird die Freistellung am saubersten.
+
+Wer über Stashed schreibt, kann eine Einladung bekommen, um im Feed zu posten: einfach an die Adresse unten schreiben.
+
+Fakten
+
+Name: Stashed. Im App Store: Stashed: Garderobe & Outfits.
+
+Entwickler: Tim Johansson, unabhängiger Entwickler, Göteborg, Schweden.
+
+Erschienen: März 2025. Version 2.0, das neue Design, im November 2026.
+
+Aktuelle Version: 2.6, 16. Dezember 2026.
+
+Preis: Kostenlos zum Herunterladen. Keine Werbung.
+
+Geräte: iPhone und iPad mit iOS 26 oder neuer. Die Vorschläge von Apple Intelligence brauchen iOS 27 und ein unterstütztes iPhone; alles andere funktioniert ohne.
+
+Sprachen: Deutsch, Englisch, Schwedisch, Spanisch, Französisch, Italienisch, Portugiesisch, Russisch, Japanisch, Koreanisch sowie vereinfachtes und traditionelles Chinesisch.
+
+Datenschutz: Kein Konto. Die Garderobe und ihre Fotos bleiben auf dem Gerät, und dort wird die Kleidung auch erkannt und freigestellt. Anonyme Nutzungsstatistiken lassen sich im Profil abschalten.
+
+App Store: apps.apple.com/app/id6743628950
+
+Kontakt: tim.johansson5@gmail.com, auf Englisch oder Schwedisch.
+
+Fakten geprüft am 16. Dezember 2026.
+
+Screenshots
+
+Vollbild-PNGs von einem iPhone 17 Pro Max, 1320 × 2868, ohne Rahmen, mit der App auf Deutsch. Für die volle Größe antippen. Dieselben Bilder auf Englisch.
+
+Film
+
+Die App-Store-Vorschau von 2.6: 29 Sekunden der App, wie sie läuft, ohne Sprecher (auf Englisch). MP4 herunterladen (886 × 1920, H.264, 8.8 MB).
+
+Icon
+
+Das Icon, 1024 × 1024 PNG. Bitte unverändert verwenden.
+
+Nutzung
+
+Text, Screenshots, Film und Icon dieser Seite dürfen in Berichten über Stashed verwendet werden. Bitte den Namen als Stashed schreiben, und „Stashed für iPhone und iPad“, wo die Geräte genannt werden.
+
+Apple, iPhone, iPad und App Store sind Marken der Apple Inc.
