@@ -3,15 +3,15 @@ Press
 
 Stashed: Garderob & outfits, för iPhone och iPad. Din garderob, vackert ordnad.
 
-Allt du behöver för att skriva om Stashed finns här: fakta, text att kopiera, skärmbilder, en film och ikonen. Inget av det slutar fungera. Ladda ner skärmbilderna, ikonen och texten (zip, 53 MB).
+Allt du behöver för att skriva om Stashed finns här: fakta, text att kopiera, skärmbilder, en film och ikonen. Inget av det slutar fungera. Ladda ner skärmbilderna, ikonen och texten (zip, 42 MB).
 
 Kort
 
-Stashed är en garderobsapp för iPhone och iPad. Du fotar ett plagg, appen klipper ut det i telefonen, och det hamnar på en vägg av marmor eller glaserat kakel bredvid resten av dina kläder, under en lampa du ställer in själv. Där sätter du ihop outfits, planerar vad du ska ha på dig och packar inför resor. Version 2.6 har en karta över fler än 2 000 vintage- och second hand-butiker i åtta städer. Stashed är gjord av Tim Johansson, en fristående utvecklare i Göteborg.
+Stashed är en garderobsapp för iPhone och iPad. Du fotar ett plagg, appen klipper ut det i telefonen, och det hamnar på en vägg av marmor eller glaserat kakel bredvid resten av dina kläder, vackert ordnade. Där sätter du ihop outfits, planerar vad du ska ha på dig och packar inför resor. Version 2.6 har en karta över fler än 2 000 vintage- och second hand-butiker i åtta städer. Stashed är gjord av Tim Johansson, en fristående utvecklare i Göteborg.
 
 Lite längre
 
-Stashed ställer allt du äger framför dig. Varje plagg du lägger till klipps ut ur sitt foto och radas upp på väggen, lika med lika: överdelar, sedan byxor och kjolar, sedan skor och väskor. Väggen är vit marmor, långa glaserade plattor eller små rosa kakel, inramad i ek. En lampa ovanför går från kallt till varmt och från svagt till starkt. Släck den, så blir rummet mörkt.
+Stashed ställer allt du äger framför dig. Varje plagg du lägger till klipps ut ur sitt foto och radas upp på väggen, lika med lika: överdelar, sedan byxor och kjolar, sedan skor och väskor. Väggen är vit marmor, långa glaserade plattor eller små rosa kakel, inramad i ek. Skärmen förblir lugn: dina kläder, och lite annat.
 
 Ett plagg läggs till med ett foto. Rikta kameran mot det eller välj bilder du redan har, så hittar Stashed plagget, klipper ut det och föreslår typ, färger, mönster och material, allt i telefonen. En skärmbild eller ordermejlet från en nätbutik fungerar också: plaggen i den kommer fram utklippta.
 
@@ -35,9 +35,11 @@ Milano 121 New York 359
 
 Från utvecklaren
 
-Jag ville se mina egna kläder så som en bra butik visar dem: i ordning, med luft runt varje plagg, i fint ljus. Inte i en överfull garderob, och inte i högar på golvet.
+Jag gjorde Stashed för människor som älskar kläder och värdesätter god smak och gott hantverk: som känner igen ett fint snitt och ser hur saker är gjorda. Jag ville att deras garderob skulle få en app gjord med samma omsorg.
 
-Det mesta arbetet har gått till saker ingen ber om. Lampan lyser upp rummet men aldrig kläderna, så en marinblå tröja är marinblå i vilket ljus som helst. Marmorn är ritad av appen, inte fotograferad. Min första skiva var bokmatchad, och under en rad skjortor såg den ut som en bläckplump, så den fick gå. En tom garderob växer igen med blommor tills det första plagget kommer in. Jag provade varje sak i min egen telefon, gång på gång, tills det såg rätt ut i handen.
+Många appar i dag ser genererade ut snarare än formgivna, eller är så fulla att kläderna försvinner bakom knapparna. Jag ville göra tvärtom: en lugn vägg, dina kläder i ordning med luft runt varje plagg, och inget på skärmen som inte behöver vara där.
+
+Varje detalj är bestämd för hand, och de flesta är saker ingen ber om. På stängerna hänger varje plagg på en egen ritad galge i krom. Marmorn är ritad av appen, inte fotograferad. Min första skiva var bokmatchad, och under en rad skjortor såg den ut som en bläckplump, så den fick gå. En tom garderob växer igen med blommor tills det första plagget kommer in. Jag provade varje sak i min egen telefon, gång på gång, tills det kändes rätt i handen.
 
 Kartan började i Göteborg, där jag bor, eftersom jag kan gå till butikerna och kolla dem själv.
 
@@ -47,8 +49,7 @@ Detaljerna
 
 Det i Stashed som tål en närmare titt, och som syns i bilderna nedan.
 
-- Lampan lyser upp rummet, inte kläderna. Värme och styrka ändrar väggen, stängerna och träet. Varje plagg behåller färgerna från sitt eget foto.
-- Mörkt läge är lampan släckt. Det finns inget mörkt tema. Vrid ner lampan helt, så blir marmorn en nästan svart sten med mjuka grå ådror, kaklet en koksgrå glasyr och eken borstad metall.
+- En lugn skärm. Kläderna har skärmen för sig själva. En skylt högst upp rymmer de få val som finns, glasknappar sitter nedanför, och inget annat tävlar med dem.
 - Marmorn är ritad, inte fotograferad. En diagonal skiva vit marmor, renderad i telefonen.
 - En galge till varje plagg. På stängerna vilar en förkromad trådgalge på plaggets egna axlar. En tröja med sluten hals får ingen galge alls, bara kroken i kragen.
 - Urklippet behåller galgen. Fota en skjorta som hänger på en dörr, så behåller Stashed skjortan och galgen och lämnar dörren.
@@ -56,11 +57,12 @@ Det i Stashed som tål en närmare titt, och som syns i bilderna nedan.
 - En tom garderob växer igen. Rosenskära, fingerborgsblommor och lavendel växer upp bakom hyllan, slår ut på ungefär tio sekunder och vajar när du lutar telefonen.
 - Skylten vänder. När orden byts rullar varje panel i skylten högst upp runt, som sidan på en kub.
 - Typsnitt. Bellefair i rubrikerna, San Francisco i allt annat, och inga ord i versaler.
+- Ett ljus som låter kläderna vara. Rummet kan bli varmare, svagare eller mörkt, och varje plagg behåller färgerna från sitt eget foto.
 - Byggd för en stor garderob. Den är gjord för att rymma 1 500 plagg och 500 outfits på en tre år gammal iPhone.
 
 Det som skiljer
 
-- Det är ett rum, inte en lista: en vägg, ekhyllor och en lampa, med dina kläder i ordning.
+- Det är ett rum, inte en lista: en vägg och ekhyllor, med dina kläder i ordning.
 - Du behöver inget konto, och urklippen görs i telefonen. Garderoben och dess foton stannar där.
 - Den har en karta över second hand-butiker i åtta städer, hämtad butik för butik, där ingen butik betalar för att vara med.
 
@@ -69,7 +71,7 @@ Prova på fem minuter
 Stashed är gratis att ladda ner, så du behöver ingen kod.
 
 - Öppna appen, välj Dammode eller Herrmode och tryck på Prova demon. En hel garderob kommer fram, utan att du fotar något.
-- Under garderoben öppnar glödlampan ljuset och kartknappen butikerna.
+- Under garderoben ställer ljusknappen in rummets ljus, och kartknappen öppnar butikerna.
 - Tryck på Skapa stil för att se stängerna, och sedan på Idé för en outfit.
 - Byt vägg i din profil, och lämna demon där också.
 - Lägg till ett riktigt plagg: lägg det platt på golvet och fota det ovanifrån. Då blir urklippet renast.

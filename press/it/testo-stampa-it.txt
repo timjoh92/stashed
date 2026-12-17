@@ -3,15 +3,15 @@ Cartella stampa
 
 Stashed: Armadio e outfit, per iPhone e iPad. Il tuo guardaroba, custodito con cura.
 
-Tutto quello che serve per scrivere di Stashed è in questa pagina: i dati, testi da copiare, gli screenshot, un video e l'icona. Nessun link scade. Scarica screenshot, icona e testo (zip, 53 MB).
+Tutto quello che serve per scrivere di Stashed è in questa pagina: i dati, testi da copiare, gli screenshot, un video e l'icona. Nessun link scade. Scarica screenshot, icona e testo (zip, 42 MB).
 
 In breve
 
-Stashed è un'app per l'armadio, per iPhone e iPad. Si fotografa un capo, l'app lo scontorna sul telefono e il capo prende il suo posto su una parete di marmo o di piastrelle smaltate, accanto al resto dei vestiti, sotto una lampada che si regola da sé. Da lì si compongono gli outfit, si decide cosa indossare ogni giorno e si prepara la valigia per i viaggi. La versione 2.6 aggiunge una mappa di oltre 2.000 negozi vintage e dell'usato in otto città, 121 a Milano. Stashed è fatta da Tim Johansson, sviluppatore indipendente a Göteborg, in Svezia.
+Stashed è un'app per l'armadio, per iPhone e iPad. Si fotografa un capo, l'app lo scontorna sul telefono e il capo prende il suo posto su una parete di marmo o di piastrelle smaltate, accanto al resto dei vestiti, custoditi con cura. Da lì si compongono gli outfit, si decide cosa indossare ogni giorno e si prepara la valigia per i viaggi. La versione 2.6 aggiunge una mappa di oltre 2.000 negozi vintage e dell'usato in otto città, 121 a Milano. Stashed è fatta da Tim Johansson, sviluppatore indipendente a Göteborg, in Svezia.
 
 Più a lungo
 
-Stashed mette davanti a te tutto quello che hai. Ogni capo aggiunto viene scontornato dalla sua foto e allineato sulla parete, simile con simile: prima i capi di sopra, poi pantaloni e gonne, poi scarpe e borse. La parete è di marmo bianco, di lunghe piastrelle smaltate o di piccole piastrelle rosa, incorniciata in rovere. Una lampada sopra va dal freddo al caldo e dal tenue al luminoso. Spegnendola, la stanza diventa buia.
+Stashed mette davanti a te tutto quello che hai. Ogni capo aggiunto viene scontornato dalla sua foto e allineato sulla parete, simile con simile: prima i capi di sopra, poi pantaloni e gonne, poi scarpe e borse. La parete è di marmo bianco, di lunghe piastrelle smaltate o di piccole piastrelle rosa, incorniciata in rovere. Lo schermo resta calmo: i vestiti, e poco altro.
 
 Un capo si aggiunge con una foto. Basta inquadrarlo con la fotocamera o scegliere foto che si hanno già: Stashed trova il capo, lo scontorna e ne suggerisce tipo, colori, fantasia e materiale, tutto sull'iPhone. Funziona anche uno screenshot o l'email d'ordine di un negozio online: i capi arrivano già scontornati.
 
@@ -35,9 +35,11 @@ Stoccolma 115 Göteborg 91
 
 Dallo sviluppatore
 
-Volevo vedere i miei vestiti come li mostra un buon negozio: in ordine, con spazio attorno a ogni capo, in una bella luce. Non in un armadio troppo pieno, e non a mucchi sul pavimento.
+Ho creato Stashed per chi ama i vestiti e apprezza il buon gusto e la qualità artigianale: chi riconosce un bel taglio e nota come è fatta una cosa. Volevo che il suo guardaroba avesse un'app fatta con la stessa cura.
 
-Gran parte del lavoro è andata in cose che nessuno chiede. La lampada illumina la stanza ma mai i vestiti, così un maglione blu navy resta blu navy con qualsiasi luce. Il marmo è disegnato dall'app, non fotografato. La mia prima lastra era a macchia aperta, e sotto una fila di camicie sembrava una macchia d'inchiostro, quindi l'ho tolta. Un armadio vuoto si riempie di fiori finché non arriva il primo capo. Ho provato ognuna di queste cose sul mio telefono, più e più volte, finché non sembrava giusta in mano.
+Molte app oggi sembrano generate più che progettate, oppure sono così affollate che i vestiti si perdono dietro i pulsanti. Volevo il contrario: una parete calma, i vestiti in ordine con spazio attorno a ogni capo, e niente sullo schermo che non debba esserci.
+
+Ogni dettaglio è stato deciso a mano, e quasi tutti sono cose che nessuno chiede. Sulle aste ogni capo è appeso alla sua gruccia cromata, disegnata dall'app. Il marmo è disegnato dall'app, non fotografato. La mia prima lastra era a macchia aperta, e sotto una fila di camicie sembrava una macchia d'inchiostro, quindi l'ho tolta. Un armadio vuoto si riempie di fiori finché non arriva il primo capo. Ho provato ognuna di queste cose sul mio telefono, più e più volte, finché non mi è sembrata giusta in mano.
 
 La mappa è nata a Göteborg, dove vivo, perché posso andare nei negozi e controllarli di persona.
 
@@ -47,8 +49,7 @@ I dettagli
 
 Le parti di Stashed che meritano uno sguardo da vicino, e che si vedono nelle immagini qui sotto.
 
-- La lampada illumina la stanza, non i vestiti. Calore e intensità cambiano la parete, le aste e il legno. Ogni capo mantiene i colori della propria foto.
-- Il buio è la lampada spenta. Non c'è un tema scuro. Abbassando del tutto la lampada, il marmo diventa una pietra quasi nera con morbide venature grigie, le piastrelle uno smalto antracite e il rovere metallo spazzolato.
+- Uno schermo calmo. I vestiti hanno lo schermo tutto per sé. Un'insegna in alto raccoglie le poche azioni che ci sono, sotto stanno i pulsanti di vetro, e nient'altro distoglie lo sguardo.
 - Il marmo è disegnato, non fotografato. Una lastra diagonale di marmo bianco, generata sul telefono.
 - Una gruccia per ogni capo. Sulle aste, una gruccia in filo cromato poggia sulle spalle di quel capo. Un maglione girocollo chiuso non ha gruccia, solo il gancio nel collo.
 - Lo scontorno tiene la gruccia. Fotografando una camicia appesa a una porta, Stashed tiene la camicia e la sua gruccia e lascia la porta.
@@ -56,11 +57,12 @@ Le parti di Stashed che meritano uno sguardo da vicino, e che si vedono nelle im
 - Un armadio vuoto fa fiorire. Cosmee, digitali e lavanda crescono dietro la mensola, sbocciano in circa dieci secondi e ondeggiano quando si inclina il telefono.
 - L'insegna gira. Quando le parole cambiano, ogni pannello dell'insegna in alto ruota come la faccia di un cubo.
 - I caratteri. Bellefair per i titoli, San Francisco per tutto il resto, e nessuna parola in maiuscolo.
+- Una luce che lascia stare i vestiti. La stanza può farsi più calda, più tenue o buia, e ogni capo conserva i colori della sua foto.
 - Pensata per un grande armadio. È fatta per contenere 1.500 capi e 500 outfit su un iPhone di tre anni fa.
 
 Cosa la rende diversa
 
-- È una stanza, non un elenco: una parete, mensole di rovere e una lampada, con i propri vestiti in ordine.
+- È una stanza, non un elenco: una parete e mensole di rovere, con i propri vestiti in ordine.
 - Non c'è un account, e gli scontorni si fanno sull'iPhone. L'armadio e le sue foto restano lì.
 - Ha una mappa dei negozi dell'usato in otto città, raccolta negozio per negozio, e nessun negozio paga per esserci.
 
@@ -69,7 +71,7 @@ Provarla in cinque minuti
 Stashed si scarica gratis, quindi non serve alcun codice.
 
 - Aprire l'app, scegliere Moda donna o Moda uomo e toccare Prova la demo. Compare un armadio pieno, senza dover fotografare nulla.
-- Sotto l'armadio, la lampadina apre la luce e il pulsante della mappa apre i negozi.
+- Sotto l'armadio, il pulsante della luce regola la luce della stanza e quello della mappa apre i negozi.
 - Toccare Crea stile per vedere le aste, poi Idea per un outfit.
 - Nel profilo si cambia la parete, e da lì si esce anche dalla demo.
 - Aggiungere un capo vero: stenderlo sul pavimento e fotografarlo dall'alto. Così lo scontorno viene più pulito.

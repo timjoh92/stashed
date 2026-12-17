@@ -3,15 +3,15 @@ Pressekit
 
 Stashed: Garderobe & Outfits, für iPhone und iPad. Deine Garderobe, schön verwahrt.
 
-Alles, um über Stashed zu schreiben, steht auf dieser Seite: die Fakten, Texte zum Übernehmen, Screenshots, ein Film und das Icon. Keiner der Links läuft ab. Screenshots, Icon und Text herunterladen (zip, 53 MB).
+Alles, um über Stashed zu schreiben, steht auf dieser Seite: die Fakten, Texte zum Übernehmen, Screenshots, ein Film und das Icon. Keiner der Links läuft ab. Screenshots, Icon und Text herunterladen (zip, 42 MB).
 
 Kurz
 
-Stashed ist eine Garderoben-App für iPhone und iPad. Man fotografiert ein Kleidungsstück, die App stellt es auf dem Telefon frei, und es bekommt seinen Platz an einer Wand aus Marmor oder glasierten Fliesen, neben der übrigen Kleidung, unter einer Lampe, die man selbst einstellt. Dort stellt man Outfits zusammen, plant, was man an welchem Tag trägt, und packt für Reisen. Version 2.6 bringt eine Karte mit mehr als 2.000 Vintage- und Secondhand-Läden in acht Städten, davon 264 in Berlin. Stashed wird von Tim Johansson entwickelt, einem unabhängigen Entwickler in Göteborg, Schweden.
+Stashed ist eine Garderoben-App für iPhone und iPad. Man fotografiert ein Kleidungsstück, die App stellt es auf dem Telefon frei, und es bekommt seinen Platz an einer Wand aus Marmor oder glasierten Fliesen, neben der übrigen Kleidung, schön verwahrt. Dort stellt man Outfits zusammen, plant, was man an welchem Tag trägt, und packt für Reisen. Version 2.6 bringt eine Karte mit mehr als 2.000 Vintage- und Secondhand-Läden in acht Städten, davon 264 in Berlin. Stashed wird von Tim Johansson entwickelt, einem unabhängigen Entwickler in Göteborg, Schweden.
 
 Etwas länger
 
-Stashed stellt alles, was man besitzt, vor einem auf. Jedes Kleidungsstück wird aus seinem Foto freigestellt und an der Wand aufgereiht, Gleiches zu Gleichem: oben die Oberteile, dann Hosen und Röcke, dann Schuhe und Taschen. Die Wand ist weißer Marmor, lange glasierte Fliesen oder kleine rosa Kacheln, gerahmt in Eiche. Eine Lampe darüber reicht von kühl bis warm und von gedimmt bis hell. Schaltet man sie aus, wird der Raum dunkel.
+Stashed stellt alles, was man besitzt, vor einem auf. Jedes Kleidungsstück wird aus seinem Foto freigestellt und an der Wand aufgereiht, Gleiches zu Gleichem: oben die Oberteile, dann Hosen und Röcke, dann Schuhe und Taschen. Die Wand ist weißer Marmor, lange glasierte Fliesen oder kleine rosa Kacheln, gerahmt in Eiche. Der Bildschirm bleibt ruhig: die eigene Kleidung, und wenig sonst.
 
 Ein Kleidungsstück kommt mit einem Foto hinzu. Man richtet die Kamera darauf oder wählt vorhandene Fotos, und Stashed findet das Teil, stellt es frei und schlägt Art, Farben, Muster und Material vor, alles auf dem iPhone. Ein Screenshot oder die Bestellmail eines Onlineshops geht auch: Die Teile darauf kommen freigestellt an.
 
@@ -35,9 +35,11 @@ Stockholm 115 Göteborg 91
 
 Vom Entwickler
 
-Ich wollte meine eigene Kleidung so sehen, wie ein guter Laden sie zeigt: geordnet, mit Raum um jedes Teil, in gutem Licht. Nicht in einem überfüllten Schrank und nicht in Stapeln auf dem Boden.
+Ich habe Stashed für Menschen gemacht, die Kleidung lieben und guten Geschmack und gutes Handwerk schätzen: die einen guten Schnitt erkennen und sehen, wie etwas gemacht ist. Ihre Garderobe sollte eine App bekommen, die mit derselben Sorgfalt gemacht ist.
 
-Die meiste Arbeit steckt in Dingen, nach denen niemand fragt. Die Lampe beleuchtet den Raum, aber nie die Kleidung, damit ein marineblauer Pullover in jedem Licht marineblau bleibt. Der Marmor wird von der App gezeichnet, nicht fotografiert. Meine erste Platte war gespiegelt, und unter einer Reihe Hemden sah sie aus wie ein Tintenklecks, also flog sie raus. Eine leere Garderobe lässt Blumen wachsen, bis das erste Kleidungsstück kommt. Jedes davon habe ich auf meinem eigenen Telefon ausprobiert, immer wieder, bis es in der Hand richtig aussah.
+Viele Apps sehen heute eher generiert als gestaltet aus, oder sie sind so voll, dass die Kleidung hinter den Knöpfen verschwindet. Ich wollte das Gegenteil: eine ruhige Wand, die eigene Kleidung geordnet, mit Raum um jedes Teil, und nichts auf dem Bildschirm, das nicht dort sein muss.
+
+Jedes Detail ist von Hand entschieden, und die meisten sind Dinge, nach denen niemand fragt. An den Stangen hängt jedes Teil an einem eigenen gezeichneten Chrombügel. Der Marmor wird von der App gezeichnet, nicht fotografiert. Meine erste Platte war gespiegelt, und unter einer Reihe Hemden sah sie aus wie ein Tintenklecks, also flog sie raus. Eine leere Garderobe lässt Blumen wachsen, bis das erste Kleidungsstück kommt. Jedes davon habe ich auf meinem eigenen Telefon ausprobiert, immer wieder, bis es sich in der Hand richtig anfühlte.
 
 Die Karte hat in Göteborg angefangen, wo ich wohne, weil ich zu den Läden hingehen und sie selbst prüfen kann.
 
@@ -47,8 +49,7 @@ Die Details
 
 Was an Stashed einen zweiten Blick lohnt, und was man in den Bildern unten sieht.
 
-- Die Lampe beleuchtet den Raum, nicht die Kleidung. Wärme und Helligkeit verändern die Wand, die Stangen und das Holz. Jedes Kleidungsstück behält die Farben seines eigenen Fotos.
-- Dunkel heißt: Lampe aus. Es gibt kein dunkles Design. Dreht man die Lampe ganz herunter, wird der Marmor zu einem fast schwarzen Stein mit weichen grauen Adern, die Fliesen zu anthrazitfarbener Glasur und die Eiche zu gebürstetem Metall.
+- Ein ruhiger Bildschirm. Die Kleidung hat den Bildschirm für sich. Ein Schild oben trägt die wenigen Aktionen, die es gibt, darunter liegen Glasknöpfe, und nichts sonst lenkt von ihr ab.
 - Der Marmor ist gezeichnet, nicht fotografiert. Eine diagonale Platte weißer Marmor, auf dem Telefon gerendert.
 - Ein Bügel für jedes Teil. An den Stangen sitzt ein verchromter Drahtbügel auf den Schultern des jeweiligen Teils. Ein Pullover mit geschlossenem Ausschnitt bekommt gar keinen Bügel, nur den Haken im Kragen.
 - Die Freistellung behält den Bügel. Fotografiert man ein Hemd, das an einer Tür hängt, behält Stashed das Hemd und seinen Bügel und lässt die Tür weg.
@@ -56,11 +57,12 @@ Was an Stashed einen zweiten Blick lohnt, und was man in den Bildern unten sieht
 - Eine leere Garderobe lässt Blumen wachsen. Schmuckkörbchen, Fingerhut und Lavendel wachsen hinter dem Regal hoch, blühen in etwa zehn Sekunden auf und wiegen sich, wenn man das Telefon neigt.
 - Das Schild dreht sich. Wenn sich die Worte ändern, rollt jedes Feld des Schilds oben herum wie die Seite eines Würfels.
 - Schrift. Bellefair für Überschriften, San Francisco für alles andere, und kein Wort in Großbuchstaben.
+- Ein Licht, das die Kleidung lässt, wie sie ist. Der Raum kann wärmer, gedämpfter oder dunkel werden, und jedes Kleidungsstück behält die Farben seines eigenen Fotos.
 - Für eine große Garderobe gebaut. Sie ist für 1.500 Kleidungsstücke und 500 Outfits auf einem drei Jahre alten iPhone gemacht.
 
 Was anders ist
 
-- Es ist ein Raum, keine Liste: eine Wand, Eichenregale und eine Lampe, mit der eigenen Kleidung in Ordnung daran.
+- Es ist ein Raum, keine Liste: eine Wand und Eichenregale, mit der eigenen Kleidung in Ordnung daran.
 - Es gibt kein Konto, und die Freistellungen entstehen auf dem iPhone. Die Garderobe und ihre Fotos bleiben dort.
 - Es gibt eine Karte mit Secondhand-Läden in acht Städten, Laden für Laden zusammengetragen, und kein Laden zahlt dafür, dabei zu sein.
 
@@ -69,7 +71,7 @@ In fünf Minuten ausprobieren
 Stashed ist kostenlos zum Herunterladen, ein Code ist also nicht nötig.
 
 - App öffnen, Damenmode oder Herrenmode wählen und auf Demo ausprobieren tippen. Eine volle Garderobe erscheint, ohne dass man etwas fotografieren muss.
-- Unter der Garderobe öffnet die Glühbirne das Licht und der Kartenknopf die Läden.
+- Unter der Garderobe stellt der Lichtknopf das Licht im Raum ein, und der Kartenknopf öffnet die Läden.
 - Auf Style erstellen tippen, um die Stangen zu sehen, dann auf Idee für ein Outfit.
 - Im Profil die Wand wechseln und dort auch die Demo verlassen.
 - Ein echtes Kleidungsstück hinzufügen: flach auf den Boden legen und von oben fotografieren. So wird die Freistellung am saubersten.
